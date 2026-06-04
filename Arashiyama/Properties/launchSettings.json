@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Arashiyama (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Arashiyama (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
